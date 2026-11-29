@@ -37,17 +37,18 @@ def path_loss_db(d, c: ChannelParams):
     return 32.4 + 20 * np.log10(d) + 20 * np.log10(c.fc_ghz)
 
 
-def sinr_db(d, c: ChannelParams, shadow_db, fading_gain):
-    """d [m]; shadow_db [dB]; fading_gain = linear power gain (mean 1)."""
+def sinr_db(d, c: ChannelParams, shadow_db, fading_gain, interf_mw=0.0):
+    """d [m]; shadow_db [dB]; fading_gain = linear power gain (mean 1);
+    interf_mw = extra interference power per packet [mW] (from other vehicles)."""
     prx_dbm = (c.tx_power_dbm + c.tx_gain_dbi + c.rx_gain_dbi
                - path_loss_db(d, c) - c.blockage_db + shadow_db
                + 10 * np.log10(np.maximum(fading_gain, 1e-12)))
-    denom_mw = 10 ** (noise_dbm(c) / 10) + 10 ** (c.interference_dbm / 10)
+    denom_mw = 10 ** (noise_dbm(c) / 10) + 10 ** (c.interference_dbm / 10) + interf_mw
     return prx_dbm - 10 * np.log10(denom_mw)
 
 
-def received(d, c: ChannelParams, shadow_db, fading_gain):
-    return sinr_db(d, c, shadow_db, fading_gain) >= c.sinr_threshold_db
+def received(d, c: ChannelParams, shadow_db, fading_gain, interf_mw=0.0):
+    return sinr_db(d, c, shadow_db, fading_gain, interf_mw) >= c.sinr_threshold_db
 
 
 def pdr_vs_distance(distances, c: ChannelParams, rng, n=4000):

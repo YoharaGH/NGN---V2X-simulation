@@ -1,4 +1,4 @@
-"""simulate.py - runs Step 1 (independent) and Step 2 (cooperative, perfect link)."""
+"""baseline_vs_cooperative.py - sensor-only braking vs cooperative braking over an ideal link."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -32,5 +32,5 @@ axes[1].set(title="Speeds", xlabel="Time [s]", ylabel="Speed [m/s]")
 axes[1].legend()
 
 plt.tight_layout()
-plt.savefig("step1_2_results.png", dpi=150)
-print("\nSaved plot: step1_2_results.png")
+plt.savefig("baseline_vs_cooperative.png", dpi=150)
+print("\nSaved plot: baseline_vs_cooperative.png")

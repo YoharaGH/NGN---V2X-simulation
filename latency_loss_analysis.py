@@ -1,4 +1,4 @@
-"""run_step3.py - Step 3: how much latency and packet loss can cooperative braking tolerate?"""
+"""latency_loss_analysis.py - Latency and packet-loss tolerance: how much latency and packet loss can cooperative braking tolerate?"""
 import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -54,5 +54,5 @@ for k, (data, title, lab) in enumerate([(coll * 100, "Collision rate [%]", "%"),
                       extent=[-25, 625, -5, 95])
     ax[k].set(title=title, xlabel="Latency [ms]", ylabel="Packet loss [%]")
     fig.colorbar(im, ax=ax[k], label=lab)
-plt.tight_layout(); plt.savefig("step3_results.png", dpi=150)
-print("\nSaved step3_results.png")
+plt.tight_layout(); plt.savefig("latency_loss_results.png", dpi=150)
+print("\nSaved latency_loss_results.png")

@@ -1,4 +1,4 @@
-"""run_step4.py - Step 4: replace the fixed loss probability with a 5.9 GHz channel model."""
+"""channel_model_analysis.py - 5.9 GHz channel model: replace the fixed loss probability with a 5.9 GHz channel model."""
 import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -63,5 +63,5 @@ ax[1].axhline(100, color="gray", ls="--", lw=1, label="sensor-only baseline")
 ax[1].set(title="Collision rate vs interference", xlabel="Interference power [dBm]", ylabel="Collision rate [%]")
 ax[2].set(title="Mean minimum gap vs interference", xlabel="Interference power [dBm]", ylabel="Gap [m]")
 ax[1].legend(); ax[2].legend()
-plt.tight_layout(); plt.savefig("step4_results.png", dpi=150)
-print("Saved step4_results.png")
+plt.tight_layout(); plt.savefig("channel_model_results.png", dpi=150)
+print("Saved channel_model_results.png")
