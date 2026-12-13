@@ -1,0 +1,166 @@
+speed_kmh,gap_m,case,collision_rate_pct,mean_min_gap_m,mean_reaction_delay_s,mean_min_ttc_s
+60,10,Independent (sensor only),100.0,0.0,1.18,0.0
+60,10,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,0.958,0.0
+60,10,"Cooperative, ideal link",0.0,3.35,0.25,1.15
+60,10,"Cooperative, NR-V2X (clear LOS)",0.0,3.14,0.263,1.08
+60,10,"Cooperative, NR-V2X (10 dB blockage)",0.3,3.11,0.265,1.08
+60,15,Independent (sensor only),100.0,0.0,1.451,0.0
+60,15,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.163,0.0
+60,15,"Cooperative, ideal link",0.0,8.35,0.25,2.46
+60,15,"Cooperative, NR-V2X (clear LOS)",0.0,8.14,0.263,2.36
+60,15,"Cooperative, NR-V2X (10 dB blockage)",0.0,8.06,0.268,2.33
+60,20,Independent (sensor only),100.0,0.0,1.694,0.0
+60,20,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.355,0.0
+60,20,"Cooperative, ideal link",0.0,13.35,0.25,3.76
+60,20,"Cooperative, NR-V2X (clear LOS)",0.0,13.12,0.264,3.63
+60,20,"Cooperative, NR-V2X (10 dB blockage)",0.0,13.03,0.27,3.58
+60,25,Independent (sensor only),100.0,0.0,1.917,0.0
+60,25,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.537,0.0
+60,25,"Cooperative, ideal link",0.0,18.35,0.25,5.07
+60,25,"Cooperative, NR-V2X (clear LOS)",0.0,18.11,0.264,4.9
+60,25,"Cooperative, NR-V2X (10 dB blockage)",0.0,17.98,0.272,4.82
+60,30,Independent (sensor only),100.0,0.0,2.124,0.0
+60,30,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.709,0.0
+60,30,"Cooperative, ideal link",0.0,23.35,0.25,6.37
+60,30,"Cooperative, NR-V2X (clear LOS)",0.0,23.1,0.265,6.16
+60,30,"Cooperative, NR-V2X (10 dB blockage)",0.0,22.93,0.276,6.05
+60,35,Independent (sensor only),100.0,0.0,2.318,0.0
+60,35,"Independent (earlier sensor, TTC 2.5 s)",0.0,1.29,1.874,0.61
+60,35,"Cooperative, ideal link",0.0,28.35,0.25,7.68
+60,35,"Cooperative, NR-V2X (clear LOS)",0.0,28.08,0.266,7.42
+60,35,"Cooperative, NR-V2X (10 dB blockage)",0.0,27.89,0.278,7.27
+60,40,Independent (sensor only),100.0,0.0,2.501,0.0
+60,40,"Independent (earlier sensor, TTC 2.5 s)",0.0,3.65,2.032,1.02
+60,40,"Cooperative, ideal link",0.0,33.35,0.25,8.99
+60,40,"Cooperative, NR-V2X (clear LOS)",0.0,33.09,0.266,8.7
+60,40,"Cooperative, NR-V2X (10 dB blockage)",0.0,32.87,0.279,8.49
+60,45,Independent (sensor only),100.0,0.0,2.743,0.0
+60,45,"Independent (earlier sensor, TTC 2.5 s)",0.0,6.1,2.185,1.32
+60,45,"Cooperative, ideal link",0.0,38.35,0.25,10.0
+60,45,"Cooperative, NR-V2X (clear LOS)",0.0,38.06,0.268,9.86
+60,45,"Cooperative, NR-V2X (10 dB blockage)",0.0,37.81,0.283,9.62
+60,50,Independent (sensor only),100.0,0.0,3.043,0.0
+60,50,"Independent (earlier sensor, TTC 2.5 s)",0.0,8.67,2.331,1.57
+60,50,"Cooperative, ideal link",0.0,43.35,0.25,10.0
+60,50,"Cooperative, NR-V2X (clear LOS)",0.0,43.06,0.268,9.95
+60,50,"Cooperative, NR-V2X (10 dB blockage)",0.0,42.76,0.286,9.8
+60,55,Independent (sensor only),100.0,0.0,3.343,0.0
+60,55,"Independent (earlier sensor, TTC 2.5 s)",0.0,11.3,2.473,1.8
+60,55,"Cooperative, ideal link",0.0,48.35,0.25,10.0
+60,55,"Cooperative, NR-V2X (clear LOS)",0.0,48.04,0.269,9.99
+60,55,"Cooperative, NR-V2X (10 dB blockage)",0.0,47.73,0.287,9.93
+60,60,Independent (sensor only),100.0,0.0,3.643,0.0
+60,60,"Independent (earlier sensor, TTC 2.5 s)",0.0,13.47,2.643,1.96
+60,60,"Cooperative, ideal link",0.0,53.35,0.25,10.0
+60,60,"Cooperative, NR-V2X (clear LOS)",0.0,53.03,0.27,10.0
+60,60,"Cooperative, NR-V2X (10 dB blockage)",0.0,52.71,0.289,9.97
+90,10,Independent (sensor only),100.0,0.0,1.18,0.0
+90,10,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,0.958,0.0
+90,10,"Cooperative, ideal link",100.0,0.0,0.25,0.0
+90,10,"Cooperative, NR-V2X (clear LOS)",100.0,0.0,0.262,0.0
+90,10,"Cooperative, NR-V2X (10 dB blockage)",100.0,0.0,0.266,0.0
+90,15,Independent (sensor only),100.0,0.0,1.451,0.0
+90,15,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.163,0.0
+90,15,"Cooperative, ideal link",0.0,3.17,0.25,1.0
+90,15,"Cooperative, NR-V2X (clear LOS)",0.0,2.85,0.263,0.93
+90,15,"Cooperative, NR-V2X (10 dB blockage)",0.3,2.75,0.267,0.9
+90,20,Independent (sensor only),100.0,0.0,1.694,0.0
+90,20,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.355,0.0
+90,20,"Cooperative, ideal link",0.0,8.17,0.25,2.02
+90,20,"Cooperative, NR-V2X (clear LOS)",0.0,7.83,0.263,1.93
+90,20,"Cooperative, NR-V2X (10 dB blockage)",0.0,7.67,0.27,1.9
+90,25,Independent (sensor only),100.0,0.0,1.917,0.0
+90,25,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.537,0.0
+90,25,"Cooperative, ideal link",0.0,13.17,0.25,3.05
+90,25,"Cooperative, NR-V2X (clear LOS)",0.0,12.8,0.265,2.93
+90,25,"Cooperative, NR-V2X (10 dB blockage)",0.0,12.61,0.272,2.88
+90,30,Independent (sensor only),100.0,0.0,2.124,0.0
+90,30,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.709,0.0
+90,30,"Cooperative, ideal link",0.0,18.17,0.25,4.08
+90,30,"Cooperative, NR-V2X (clear LOS)",0.0,17.8,0.265,3.94
+90,30,"Cooperative, NR-V2X (10 dB blockage)",0.0,17.54,0.275,3.85
+90,35,Independent (sensor only),100.0,0.0,2.318,0.0
+90,35,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.874,0.0
+90,35,"Cooperative, ideal link",0.0,23.17,0.25,5.1
+90,35,"Cooperative, NR-V2X (clear LOS)",0.0,22.78,0.266,4.93
+90,35,"Cooperative, NR-V2X (10 dB blockage)",0.0,22.51,0.276,4.84
+90,40,Independent (sensor only),100.0,0.0,2.501,0.0
+90,40,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.032,0.0
+90,40,"Cooperative, ideal link",0.0,28.17,0.25,6.13
+90,40,"Cooperative, NR-V2X (clear LOS)",0.0,27.76,0.266,5.93
+90,40,"Cooperative, NR-V2X (10 dB blockage)",0.0,27.39,0.281,5.78
+90,45,Independent (sensor only),100.0,0.0,2.675,0.0
+90,45,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.185,0.0
+90,45,"Cooperative, ideal link",0.0,33.17,0.25,7.15
+90,45,"Cooperative, NR-V2X (clear LOS)",0.0,32.77,0.266,6.94
+90,45,"Cooperative, NR-V2X (10 dB blockage)",0.0,32.32,0.284,6.73
+90,50,Independent (sensor only),100.0,0.0,2.842,0.0
+90,50,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.331,0.0
+90,50,"Cooperative, ideal link",0.0,38.17,0.25,8.18
+90,50,"Cooperative, NR-V2X (clear LOS)",0.0,37.71,0.268,7.91
+90,50,"Cooperative, NR-V2X (10 dB blockage)",0.0,37.33,0.284,7.72
+90,55,Independent (sensor only),100.0,0.0,3.001,0.0
+90,55,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.473,0.0
+90,55,"Cooperative, ideal link",0.0,43.17,0.25,9.2
+90,55,"Cooperative, NR-V2X (clear LOS)",0.0,42.7,0.269,8.91
+90,55,"Cooperative, NR-V2X (10 dB blockage)",0.0,42.24,0.287,8.66
+90,60,Independent (sensor only),100.0,0.0,3.154,0.0
+90,60,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.611,0.0
+90,60,"Cooperative, ideal link",0.0,48.17,0.25,10.0
+90,60,"Cooperative, NR-V2X (clear LOS)",0.0,47.67,0.27,9.84
+90,60,"Cooperative, NR-V2X (10 dB blockage)",0.0,47.18,0.289,9.56
+100,10,Independent (sensor only),100.0,0.0,1.18,0.0
+100,10,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,0.958,0.0
+100,10,"Cooperative, ideal link",100.0,0.0,0.25,0.0
+100,10,"Cooperative, NR-V2X (clear LOS)",100.0,0.0,0.262,0.0
+100,10,"Cooperative, NR-V2X (10 dB blockage)",100.0,0.0,0.265,0.0
+100,15,Independent (sensor only),100.0,0.0,1.451,0.0
+100,15,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.163,0.0
+100,15,"Cooperative, ideal link",0.0,1.17,0.25,0.58
+100,15,"Cooperative, NR-V2X (clear LOS)",2.0,0.84,0.263,0.48
+100,15,"Cooperative, NR-V2X (10 dB blockage)",6.0,0.81,0.267,0.47
+100,20,Independent (sensor only),100.0,0.0,1.694,0.0
+100,20,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.355,0.0
+100,20,"Cooperative, ideal link",0.0,6.17,0.25,1.56
+100,20,"Cooperative, NR-V2X (clear LOS)",0.0,5.79,0.263,1.47
+100,20,"Cooperative, NR-V2X (10 dB blockage)",0.0,5.59,0.271,1.43
+100,25,Independent (sensor only),100.0,0.0,1.917,0.0
+100,25,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.537,0.0
+100,25,"Cooperative, ideal link",0.0,11.17,0.25,2.51
+100,25,"Cooperative, NR-V2X (clear LOS)",0.0,10.76,0.265,2.41
+100,25,"Cooperative, NR-V2X (10 dB blockage)",0.0,10.55,0.272,2.36
+100,30,Independent (sensor only),100.0,0.0,2.124,0.0
+100,30,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.709,0.0
+100,30,"Cooperative, ideal link",0.0,16.17,0.25,3.47
+100,30,"Cooperative, NR-V2X (clear LOS)",0.0,15.76,0.265,3.35
+100,30,"Cooperative, NR-V2X (10 dB blockage)",0.0,15.48,0.275,3.27
+100,35,Independent (sensor only),100.0,0.0,2.318,0.0
+100,35,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,1.874,0.0
+100,35,"Cooperative, ideal link",0.0,21.17,0.25,4.43
+100,35,"Cooperative, NR-V2X (clear LOS)",0.0,20.75,0.265,4.28
+100,35,"Cooperative, NR-V2X (10 dB blockage)",0.0,20.43,0.277,4.19
+100,40,Independent (sensor only),100.0,0.0,2.501,0.0
+100,40,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.032,0.0
+100,40,"Cooperative, ideal link",0.0,26.17,0.25,5.39
+100,40,"Cooperative, NR-V2X (clear LOS)",0.0,25.7,0.267,5.21
+100,40,"Cooperative, NR-V2X (10 dB blockage)",0.0,25.34,0.28,5.09
+100,45,Independent (sensor only),100.0,0.0,2.675,0.0
+100,45,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.185,0.0
+100,45,"Cooperative, ideal link",0.0,31.17,0.25,6.35
+100,45,"Cooperative, NR-V2X (clear LOS)",0.0,30.71,0.266,6.15
+100,45,"Cooperative, NR-V2X (10 dB blockage)",0.0,30.25,0.283,5.98
+100,50,Independent (sensor only),100.0,0.0,2.842,0.0
+100,50,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.331,0.0
+100,50,"Cooperative, ideal link",0.0,36.17,0.25,7.3
+100,50,"Cooperative, NR-V2X (clear LOS)",0.0,35.65,0.269,7.06
+100,50,"Cooperative, NR-V2X (10 dB blockage)",0.0,35.16,0.286,6.87
+100,55,Independent (sensor only),100.0,0.0,3.001,0.0
+100,55,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.473,0.0
+100,55,"Cooperative, ideal link",0.0,41.17,0.25,8.26
+100,55,"Cooperative, NR-V2X (clear LOS)",0.0,40.67,0.268,8.01
+100,55,"Cooperative, NR-V2X (10 dB blockage)",0.0,40.15,0.287,7.78
+100,60,Independent (sensor only),100.0,0.0,3.154,0.0
+100,60,"Independent (earlier sensor, TTC 2.5 s)",100.0,0.0,2.611,0.0
+100,60,"Cooperative, ideal link",0.0,46.17,0.25,9.22
+100,60,"Cooperative, NR-V2X (clear LOS)",0.0,45.62,0.27,8.92
+100,60,"Cooperative, NR-V2X (10 dB blockage)",0.0,45.07,0.289,8.66

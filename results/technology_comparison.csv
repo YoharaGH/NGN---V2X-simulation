@@ -1,0 +1,73 @@
+scenario,density_veh_per_km,technology,pdr_at_gap_pct,collision_rate_pct,mean_min_gap_m,mean_reaction_delay_s
+Clear line of sight,10,802.11p (DSRC),99.9,0.0,13.15,0.251
+Clear line of sight,10,NR-V2X sidelink,99.6,0.0,12.89,0.261
+Clear line of sight,10,VLC only,83.2,9.6,11.71,0.417
+Clear line of sight,10,Hybrid NR-V2X + VLC,100.0,0.0,13.1,0.253
+Clear line of sight,25,802.11p (DSRC),99.9,0.0,13.15,0.251
+Clear line of sight,25,NR-V2X sidelink,99.1,0.0,12.87,0.262
+Clear line of sight,25,VLC only,82.9,10.0,11.68,0.423
+Clear line of sight,25,Hybrid NR-V2X + VLC,99.9,0.0,13.1,0.253
+Clear line of sight,50,802.11p (DSRC),99.4,0.0,13.14,0.251
+Clear line of sight,50,NR-V2X sidelink,98.4,0.0,12.86,0.262
+Clear line of sight,50,VLC only,83.8,10.7,11.58,0.435
+Clear line of sight,50,Hybrid NR-V2X + VLC,99.7,0.0,13.09,0.253
+Clear line of sight,100,802.11p (DSRC),88.2,0.0,12.78,0.266
+Clear line of sight,100,NR-V2X sidelink,97.0,0.0,12.8,0.265
+Clear line of sight,100,VLC only,83.4,9.5,11.73,0.416
+Clear line of sight,100,Hybrid NR-V2X + VLC,99.6,0.0,13.09,0.253
+Clear line of sight,150,802.11p (DSRC),29.3,11.5,8.19,0.483
+Clear line of sight,150,NR-V2X sidelink,95.8,0.0,12.76,0.267
+Clear line of sight,150,VLC only,83.0,10.7,11.56,0.436
+Clear line of sight,150,Hybrid NR-V2X + VLC,99.0,0.0,13.09,0.253
+Clear line of sight,200,802.11p (DSRC),11.2,51.1,3.67,0.951
+Clear line of sight,200,NR-V2X sidelink,93.6,0.0,12.72,0.268
+Clear line of sight,200,VLC only,83.6,10.5,11.55,0.435
+Clear line of sight,200,Hybrid NR-V2X + VLC,98.8,0.0,13.08,0.253
+Clear line of sight,300,802.11p (DSRC),11.1,51.8,3.64,0.962
+Clear line of sight,300,NR-V2X sidelink,90.5,0.0,12.61,0.272
+Clear line of sight,300,VLC only,83.1,9.7,11.68,0.42
+Clear line of sight,300,Hybrid NR-V2X + VLC,98.4,0.0,13.06,0.254
+Clear line of sight,400,802.11p (DSRC),11.0,50.4,3.78,0.938
+Clear line of sight,400,NR-V2X sidelink,87.4,0.0,12.58,0.274
+Clear line of sight,400,VLC only,83.8,9.2,11.75,0.412
+Clear line of sight,400,Hybrid NR-V2X + VLC,97.8,0.0,13.04,0.255
+Clear line of sight,600,802.11p (DSRC),11.0,48.7,3.84,0.928
+Clear line of sight,600,NR-V2X sidelink,82.2,0.1,12.28,0.286
+Clear line of sight,600,VLC only,83.7,8.8,11.78,0.406
+Clear line of sight,600,Hybrid NR-V2X + VLC,96.7,0.0,12.99,0.257
+Truck in the way,10,802.11p (DSRC),100.0,0.0,13.15,0.251
+Truck in the way,10,NR-V2X sidelink,98.9,0.0,12.87,0.262
+Truck in the way,10,VLC only,4.7,94.3,0.74,1.822
+Truck in the way,10,Hybrid NR-V2X + VLC,99.1,0.0,12.88,0.262
+Truck in the way,25,802.11p (DSRC),99.9,0.0,13.15,0.251
+Truck in the way,25,NR-V2X sidelink,97.7,0.0,12.83,0.263
+Truck in the way,25,VLC only,4.2,95.5,0.58,1.842
+Truck in the way,25,Hybrid NR-V2X + VLC,97.5,0.0,12.84,0.263
+Truck in the way,50,802.11p (DSRC),99.4,0.0,13.13,0.251
+Truck in the way,50,NR-V2X sidelink,95.0,0.0,12.74,0.267
+Truck in the way,50,VLC only,4.4,95.2,0.62,1.838
+Truck in the way,50,Hybrid NR-V2X + VLC,95.6,0.0,12.77,0.266
+Truck in the way,100,802.11p (DSRC),88.3,0.0,12.81,0.265
+Truck in the way,100,NR-V2X sidelink,90.0,0.0,12.62,0.272
+Truck in the way,100,VLC only,4.7,94.4,0.73,1.825
+Truck in the way,100,Hybrid NR-V2X + VLC,90.3,0.0,12.6,0.273
+Truck in the way,150,802.11p (DSRC),30.1,11.6,8.1,0.487
+Truck in the way,150,NR-V2X sidelink,85.8,0.0,12.45,0.279
+Truck in the way,150,VLC only,4.2,94.5,0.71,1.826
+Truck in the way,150,Hybrid NR-V2X + VLC,85.4,0.0,12.44,0.279
+Truck in the way,200,802.11p (DSRC),10.9,49.4,3.84,0.929
+Truck in the way,200,NR-V2X sidelink,80.8,0.0,12.31,0.285
+Truck in the way,200,VLC only,4.8,95.1,0.63,1.836
+Truck in the way,200,Hybrid NR-V2X + VLC,81.3,0.0,12.3,0.285
+Truck in the way,300,802.11p (DSRC),11.5,49.1,3.77,0.936
+Truck in the way,300,NR-V2X sidelink,71.2,0.1,11.88,0.302
+Truck in the way,300,VLC only,4.7,94.6,0.7,1.827
+Truck in the way,300,Hybrid NR-V2X + VLC,72.5,0.0,11.91,0.3
+Truck in the way,400,802.11p (DSRC),11.0,50.7,3.78,0.94
+Truck in the way,400,NR-V2X sidelink,63.0,0.4,11.42,0.321
+Truck in the way,400,VLC only,4.3,95.1,0.63,1.836
+Truck in the way,400,Hybrid NR-V2X + VLC,65.4,0.5,11.51,0.317
+Truck in the way,600,802.11p (DSRC),11.8,50.8,3.73,0.944
+Truck in the way,600,NR-V2X sidelink,49.6,3.4,10.24,0.376
+Truck in the way,600,VLC only,5.0,95.1,0.64,1.835
+Truck in the way,600,Hybrid NR-V2X + VLC,52.6,3.2,10.39,0.367
