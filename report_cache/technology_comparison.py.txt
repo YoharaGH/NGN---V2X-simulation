@@ -1,0 +1,30 @@
+Collision rate [%] at the 25 m scenario gap (sensor-only baseline = 100%):
+
+Clear line of sight:
+density |      802.11p (DSRC)|     NR-V2X sidelink|            VLC only| Hybrid NR-V2X + VLC
+     10 |                 0.0|                 0.0|                 9.6|                 0.0
+     25 |                 0.0|                 0.0|                10.0|                 0.0
+     50 |                 0.0|                 0.0|                10.7|                 0.0
+    100 |                 0.0|                 0.0|                 9.5|                 0.0
+    150 |                11.5|                 0.0|                10.7|                 0.0
+    200 |                51.1|                 0.0|                10.5|                 0.0
+    300 |                51.8|                 0.0|                 9.7|                 0.0
+    400 |                50.4|                 0.0|                 9.2|                 0.0
+    600 |                48.7|                 0.1|                 8.8|                 0.0
+
+Truck in the way:
+density |      802.11p (DSRC)|     NR-V2X sidelink|            VLC only| Hybrid NR-V2X + VLC
+     10 |                 0.0|                 0.0|                94.3|                 0.0
+     25 |                 0.0|                 0.0|                95.5|                 0.0
+     50 |                 0.0|                 0.0|                95.2|                 0.0
+    100 |                 0.0|                 0.0|                94.4|                 0.0
+    150 |                11.6|                 0.0|                94.5|                 0.0
+    200 |                49.4|                 0.0|                95.1|                 0.0
+    300 |                49.1|                 0.1|                94.6|                 0.0
+    400 |                50.7|                 0.4|                95.1|                 0.5
+    600 |                50.8|                 3.4|                95.1|                 3.2
+
+DSRC channel busy ratio by density: 50 veh/km -> 0.25, 150 veh/km -> 0.75, 300 veh/km -> 0.98, 600 veh/km -> 0.98
+Saved results/technology_comparison.csv
+NOTE: illustrative, assumption-driven comparison - see the docstring for known asymmetries.
+Saved technology_comparison.png

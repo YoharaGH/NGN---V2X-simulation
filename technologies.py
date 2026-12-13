@@ -12,7 +12,7 @@ parameters against the literature (e.g. arXiv 1903.08391 for 802.11bd vs NR-V2X)
 import numpy as np
 from dataclasses import dataclass, replace
 import channel as ch
-from comms import BaseLink
+from comms import BaseLink, _radio_info
 
 
 @dataclass
@@ -63,10 +63,18 @@ class DSRCLink(BaseLink):
         c = replace(self.c, sinr_threshold_db=self.d.sinr_threshold_db)
         shadow = rng.normal(0, c.shadow_sigma_db, shape)
         fading = rng.gamma(c.nakagami_m, 1 / c.nakagami_m, shape)
-        return ch.received(distance, c, shadow, fading)
+        sinr = ch.sinr_db(distance, c, shadow, fading)
+        if shape == (1,):
+            self.last_info = _radio_info("dsrc", distance, c, shadow[0], fading[0], 0.0, sinr[0])
+        return sinr >= c.sinr_threshold_db
 
     def packet_ok(self, distance, n, rng):
-        return self._channel_ok(distance, (n,), rng) & (rng.random(n) >= self.mac_loss())
+        radio = self._channel_ok(distance, (n,), rng)
+        draw = rng.random(n)
+        if n == 1:
+            self.last_info.update({"cbr": self.cbr(), "mac_loss": float(self.mac_loss()),
+                                   "mac_draw": float(draw[0])})
+        return radio & (draw >= self.mac_loss())
 
     def first_arrival(self, n, rng, gap_fn, k=30):
         ts = self.times(k)
@@ -93,7 +101,13 @@ class VLCLink(BaseLink):
         return np.full(n, self.v.latency_s)
 
     def packet_ok(self, distance, n, rng):
-        return (rng.random(n) < self.v.p_los) & (rng.random(n) < self.range_prob(distance))
+        d_los, d_rng = rng.random(n), rng.random(n)
+        p_rng = self.range_prob(distance)
+        if n == 1:
+            self.last_info = {"model": "vlc", "d": float(distance), "p_los": self.v.p_los,
+                              "los_draw": float(d_los[0]), "p_range": float(p_rng),
+                              "range_draw": float(d_rng[0])}
+        return (d_los < self.v.p_los) & (d_rng < p_rng)
 
     def first_arrival(self, n, rng, gap_fn, k=30):
         ts = self.times(k)
@@ -113,7 +127,10 @@ class CombinedLink(BaseLink):
         return np.min([l.first_arrival(n, rng, gap_fn, k) for l in self.links], axis=0)
 
     def packet_ok(self, distance, n, rng):
-        return np.any([l.packet_ok(distance, n, rng) for l in self.links], axis=0)
+        oks = [l.packet_ok(distance, n, rng) for l in self.links]
+        self.last_info = {"model": "hybrid", "parts": [(l.last_info, bool(np.atleast_1d(o)[0]))
+                                                       for l, o in zip(self.links, oks)]}
+        return np.any(oks, axis=0)
 
     def latency_samples(self, n, rng):
         return np.min([l.latency_samples(n, rng) for l in self.links], axis=0)

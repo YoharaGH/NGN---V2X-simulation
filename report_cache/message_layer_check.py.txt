@@ -1,0 +1,20 @@
+1) Ideal link through the message layer: min gap 13.17 m, brake command 0.05 s | reference 13.17 m, 0.05 s -> PASS
+2) latency 150 ms, loss 60%:
+   message-level (400 trials): 14.8% (+/- 3.5%)
+   fast Monte Carlo:            12.8%
+   closed form:                 13.0%   -> PASS
+
+3) Collision rate [%] at 20 ms latency, by number of event-warning transmissions:
+   loss  |     x1 |     x2 |     x3
+     0%  |    0.0 |    0.0 |    0.0
+    10%  |    0.0 |    0.0 |    0.0
+    20%  |    0.0 |    0.0 |    0.0
+    30%  |    0.1 |    0.0 |    0.0
+    40%  |    0.4 |    0.1 |    0.1
+    50%  |    1.4 |    0.8 |    0.4
+    60%  |    4.6 |    2.9 |    1.8
+    70%  |   11.9 |    8.3 |    5.8
+    80%  |   25.6 |   20.8 |   16.1
+    90%  |   53.5 |   47.5 |   42.6
+
+Saved message_layer_results.png

@@ -1,0 +1,18 @@
+Latest warning arrival that still avoids a collision: 527 ms
+
+Check: latency 150 ms, loss 60% -> formula 12.960% | Monte Carlo 12.280%
+
+Minimum PDR required (target collision rate):
+  latency  10 ms:  39.3% (<= 5.0%),  53.6% (<= 1.0%),  68.4% (<= 0.1%)
+  latency 100 ms:  45.1% (<= 5.0%),  60.2% (<= 1.0%),  74.9% (<= 0.1%)
+  latency 250 ms:  63.2% (<= 5.0%),  78.5% (<= 1.0%),  90.0% (<= 0.1%)
+  latency 400 ms:  77.6% (<= 5.0%),  90.0% (<= 1.0%),  96.8% (<= 0.1%)
+  latency 500 ms:  95.0% (<= 5.0%),  99.0% (<= 1.0%),  99.9% (<= 0.1%)
+
+Real NR-V2X link at the scenario gap:
+  Light traffic, clear LOS                 PDR  94.9% | needed for <=1%: 53.6% | collision rate  0.00%  (OK)
+  Dense traffic, clear LOS                 PDR  69.5% | needed for <=1%: 53.6% | collision rate  0.38%  (OK)
+  Dense traffic, truck blockage (10 dB)    PDR  29.4% | needed for <=1%: 53.6% | collision rate 17.10%  (NOT enough)
+  Dense traffic, heavy blockage (20 dB)    PDR   4.2% | needed for <=1%: 53.6% | collision rate 78.44%  (NOT enough)
+
+Saved safety_envelope.png

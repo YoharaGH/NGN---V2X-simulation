@@ -1,0 +1,13 @@
+Full metric set at the default scenario (90 km/h, gap 25 m):
+case                                     | collisions | min gap | reaction delay | min TTC
+Independent (sensor only)                |    100.0% |   0.0 m |      1917 ms   | 0.00 s
+Cooperative, ideal link                  |      0.0% |  13.2 m |       250 ms   | 3.05 s
+Cooperative, NR-V2X (clear LOS)          |      0.0% |  12.8 m |       264 ms   | 2.94 s
+Cooperative, NR-V2X (10 dB blockage)     |      0.0% |  12.6 m |       273 ms   | 2.88 s
+
+Shortest initial gap with 0% collisions for each case (resolution 5 m):
+   60 km/h -> sensor only: none <= 60 m | earlier sensor: >=35 m | ideal link: >=10 m | NR-V2X (clear LOS): >=10 m | NR-V2X (10 dB blockage): >=10 m
+   90 km/h -> sensor only: none <= 60 m | earlier sensor: none <= 60 m | ideal link: >=15 m | NR-V2X (clear LOS): >=15 m | NR-V2X (10 dB blockage): >=15 m
+  100 km/h -> sensor only: none <= 60 m | earlier sensor: none <= 60 m | ideal link: >=15 m | NR-V2X (clear LOS): >=20 m | NR-V2X (10 dB blockage): >=20 m
+Saved results/scenario_sweep.csv
+Saved scenario_sweep.png

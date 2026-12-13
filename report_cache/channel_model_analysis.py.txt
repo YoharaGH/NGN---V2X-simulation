@@ -1,0 +1,10 @@
+Noise floor: -95.0 dBm | mean SINR at 25 m: 42.2 dB (threshold 5.0 dB) -> link margin ~37 dB
+Blockage  0 dB: PDR drops below 90% at ~920 m
+Blockage 15 dB: PDR drops below 90% at ~170 m
+Blockage 30 dB: PDR drops below 90% at ~30 m
+Blockage  0 dB: collision rate exceeds 5% once interference > -60.0 dBm
+Blockage 20 dB: collision rate exceeds 5% once interference > -80.0 dBm
+Blockage 40 dB: collision rate exceeds 5% once interference > -100.0 dBm
+
+Ideal link: 0% collisions | sensor-only baseline: 100%
+Saved channel_model_results.png

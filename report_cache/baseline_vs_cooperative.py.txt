@@ -1,0 +1,6 @@
+Scenario: v0=25.0 m/s, gap0=25.0 m, A decel=8.0, B decel=7.0
+
+independent  | collision: True  | min gap:   0.00 m | B brake command at: 1.717 s
+cooperative  | collision: False | min gap:  13.17 m | B brake command at: 0.05 s
+
+Saved plot: baseline_vs_cooperative.png

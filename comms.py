@@ -25,9 +25,20 @@ def send_times(k=30, repeats=1, spacing=0.005):
     return np.concatenate([event, periodic])
 
 
+def _radio_info(model, d, c, shadow_db, fading_gain, interf_mw, sinr):
+    """Link-budget numbers of one packet (same maths as channel.sinr_db) for viewers/consoles."""
+    fade_db = 10 * np.log10(max(float(fading_gain), 1e-12))
+    pl = float(ch.path_loss_db(d, c))
+    prx = c.tx_power_dbm + c.tx_gain_dbi + c.rx_gain_dbi - pl - c.blockage_db + float(shadow_db) + fade_db
+    return {"model": model, "d": float(d), "pl": pl, "blockage": c.blockage_db, "shadow": float(shadow_db),
+            "fade_db": fade_db, "prx": prx, "noise_dbm": float(ch.noise_dbm(c)),
+            "interf_mw": float(interf_mw), "sinr": float(sinr), "thr": c.sinr_threshold_db}
+
+
 class BaseLink:
     event_repeats = 1
     repeat_spacing = 0.005
+    last_info = None     # details of the most recent packet_ok(n=1) call, for viewers/consoles
 
     def times(self, k=30):
         return send_times(k, self.event_repeats, self.repeat_spacing)
@@ -47,6 +58,7 @@ class IdealLink(BaseLink):               # no delay, no loss
         return np.zeros(n)
 
     def packet_ok(self, distance, n, rng):
+        self.last_info = {"model": "ideal"}
         return np.ones(n, dtype=bool)
 
     def latency_samples(self, n, rng):
@@ -64,7 +76,9 @@ class SimpleLink(BaseLink):              # fixed latency + independent random lo
         return np.where(ok, ts[None, :] + self.latency, np.inf).min(axis=1)
 
     def packet_ok(self, distance, n, rng):
-        return rng.random(n) >= self.loss
+        draw = rng.random(n)
+        self.last_info = {"model": "simple", "loss": self.loss, "draw": float(draw[0])}
+        return draw >= self.loss
 
     def latency_samples(self, n, rng):
         return np.full(n, self.latency)
@@ -84,7 +98,11 @@ class NRV2XLink(BaseLink):               # reception decided by the channel mode
         c = self.c
         shadow = rng.normal(0, c.shadow_sigma_db, n)
         fading = rng.gamma(c.nakagami_m, 1 / c.nakagami_m, n)
-        return ch.received(distance, c, shadow, fading, self._interf(rng, (n,)))
+        interf = self._interf(rng, (n,))
+        sinr = ch.sinr_db(distance, c, shadow, fading, interf)
+        self.last_info = _radio_info("nrv2x", distance, c, shadow[0], fading[0], np.atleast_1d(interf)[0],
+                                     np.atleast_1d(sinr)[0])
+        return sinr >= c.sinr_threshold_db
 
     def latency_samples(self, n, rng):
         return rng.uniform(*self.latency_range, n)

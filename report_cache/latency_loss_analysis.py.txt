@@ -1,0 +1,13 @@
+Validation: time-stepped min gap 13.17 m | fast model 13.17 m
+Sensor-only brake starts at 1.92 s  (baseline collision)
+Latest warning arrival that still avoids a collision: 527 ms after Car A starts braking
+
+Collision rate at 20 ms latency vs packet loss:
+  loss 0%: 0.0%
+  loss 20%: 0.0%
+  loss 40%: 0.3%
+  loss 60%: 4.1%
+  loss 80%: 26.0%
+  loss 90%: 53.5%
+
+Saved latency_loss_results.png
